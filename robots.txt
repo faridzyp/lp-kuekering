@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lp-kuekering.vercel.app/sitemap.xml
+Sitemap: https://naufaldwicookies.vercel.app/sitemap.xml
